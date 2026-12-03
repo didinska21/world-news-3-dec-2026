@@ -11,6 +11,21 @@ contains six drawn lead scenes, 43 compact briefs, a schematic world map with a
 Every story is date-checked against the supplied Thursday 3 December source
 list. The image does not claim that a reading slot is an event timestamp.
 
+The corrected date list replaces briefs 10, 18 and 38 with Kim Jong Un's
+return from China (AP / Yonhap), Scotland's 2027–28 draft budget (BBC), and
+Egypt's nutrition project for 300,000 mothers and children (UNICEF).
+Brief 39 describes Gulf tanker attacks and Brent near $95.53 (Reuters).
+The public Huang Senate hearing is attributed to WSJ; the petrol-price,
+Nathan Lyon and Victorian cabinet briefs name RAC, ABC Sport and BritBrief.
+The supplied date re-verification retains briefs 14, 21, 31 and 39.
+
+Five redrawn lead scenes show a domed Senate chamber, a flat-topped
+columned Supreme Court with scales, a Papua street crowd and smoke,
+a courthouse with a gavel and scales, and a chip-backed Senate hearing.
+The Ukraine scene is retained with Zelensky's reaction in its deck.
+Briefs use 42-pixel rows, 8-pixel headlines and 6-pixel region/source lines.
+The map uses recognisable coloured continent outlines and internal labels.
+
 ## Regions
 
 North America · Central America & Caribbean · South America · Western Europe ·
@@ -28,13 +43,12 @@ random values, or PNG metadata.
 
 ## Verification
 
-- PNG: 1024 × 1024, 136,534 bytes, 5 CRC-valid chunks, no metadata.
-- `entry.png` SHA-256: `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`.
-- Python render runs 1 and 2: both
-  `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`.
-- `main.ts` output runs 1 and 2: both
-  `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`, byte-
-  identical to the bundled image.
-- Story count: 49 (6 leads and 43 briefs). Region-key count: 14.
-- Text-width audit: lead headlines and summaries and all brief headlines fit
-  their assigned boxes; every story number from 1 through 49 appears once.
+This is the first documentation pass for the corrected image. Final byte
+counts, SHA-256 digests, repeated-run comparisons, PNG validation, layout
+checks and the kit preflight result will be recorded in a separate revision
+after the verification run. The old image's measurements have been removed.
+
+The renderer asserts unique story numbers 1–49, 14 region-key entries,
+complete two-line brief headlines, and all 43 source lines inside their
+42-pixel rows. Native-resolution lead, brief and map/key crops and a
+300-pixel overview will be inspected before recording final results.
