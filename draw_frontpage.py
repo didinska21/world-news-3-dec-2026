@@ -285,8 +285,8 @@ def draw_map(draw: ImageDraw.ImageDraw) -> None:
     draw.polygon([(ox + 345, oy + 92), (ox + 378, oy + 103), (ox + 399, oy + 128), (ox + 381, oy + 148), (ox + 352, oy + 136), (ox + 334, oy + 115)], fill=land, outline=INK)
     draw.ellipse((ox + 395, oy + 143, ox + 446, oy + 158), fill=land, outline=INK)
     for lx, ly, text, color in [
-        (42, 60, "NA", PALETTE[0]), (165, 147, "SA", PALETTE[1]), (247, 48, "EU", PALETTE[2]),
-        (298, 85, "AS", PALETTE[3]), (372, 131, "AF", PALETTE[4]), (422, 154, "OC", PALETTE[5]),
+        (42, 60, "NA", PALETTE[0]), (165, 147, "SA", PALETTE[2]), (247, 48, "EU", PALETTE[3]),
+        (298, 85, "AS", PALETTE[9]), (372, 131, "NAf", PALETTE[6]), (422, 154, "OC", PALETTE[12]),
     ]:
         draw.ellipse((x + lx - 4, y + ly - 4, x + lx + 4, y + ly + 4), fill=color, outline=INK)
         draw.text((x + lx + 7, y + ly - 5), text, font=font(SANS_BOLD, 6), fill=INK)

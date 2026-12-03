@@ -28,12 +28,12 @@ random values, or PNG metadata.
 
 ## Verification
 
-- PNG: 1024 × 1024, 136,460 bytes, 5 CRC-valid chunks, no metadata.
-- `entry.png` SHA-256: `264363f84ac62742c50609ced44888d2cf78a82a8ec19b561e37597bf87f037b`.
+- PNG: 1024 × 1024, 136,534 bytes, 5 CRC-valid chunks, no metadata.
+- `entry.png` SHA-256: `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`.
 - Python render runs 1 and 2: both
-  `264363f84ac62742c50609ced44888d2cf78a82a8ec19b561e37597bf87f037b`.
+  `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`.
 - `main.ts` output runs 1 and 2: both
-  `264363f84ac62742c50609ced44888d2cf78a82a8ec19b561e37597bf87f037b`, byte-
+  `3fce22809503c0bc7ffdf70d8c8e6e91a3786cee292363390b5bc3050889034e`, byte-
   identical to the bundled image.
 - Story count: 49 (6 leads and 43 briefs). Region-key count: 14.
 - Text-width audit: lead headlines and summaries and all brief headlines fit
